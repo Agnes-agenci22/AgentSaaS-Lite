@@ -1,0 +1,36 @@
+{
+  "name": "agentsaas-lite",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Free AI SaaS starter: Next.js 16 + Supabase auth + GPT-4o chat. Paid version adds RAG + Stripe.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.6.2",
+    "@supabase/supabase-js": "^2.49.4",
+    "openai": "^4.104.0",
+    "zod": "^3.24.2",
+    "tailwind-merge": "^2.6.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.503.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "next": "^16.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.8.3",
+    "tailwindcss": "^4.0.0",
+    "@tailwindcss/postcss": "^4.0.0",
+    "dotenv": "^16.4.7",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.5.0"
+  }
+}
